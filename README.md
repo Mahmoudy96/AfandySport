@@ -12,7 +12,7 @@ A Laravel online store using the following stack:
 
 ## Prerequisites
 
-- **PHP 8.2+** and **Composer** — [Install via php.new](https://php.new) or [Laravel Herd](https://herd.laravel.com)
+- **PHP 8.4+** and **Composer** — [Install via php.new](https://php.new) or [Laravel Herd](https://herd.laravel.com) (Herd: pick PHP 8.4 in the UI)
 - **Node.js** and **npm** — for Vite and frontend assets
 - **PostgreSQL** — or use Docker Sail (see below)
 
@@ -47,6 +47,8 @@ A Laravel online store using the following stack:
 6. Visit **http://localhost** (or the URL Sail shows).
 
 ### Option 2: Local PHP + PostgreSQL
+
+Use **PHP 8.4+** on your machine (`php -v`). On Windows, install via [php.new](https://php.new), [Laravel Herd](https://herd.laravel.com), or another stack, then ensure `php` is on your `PATH`.
 
 1. **Install dependencies:**
    ```bash

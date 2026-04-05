@@ -26,7 +26,6 @@ Thumbs.db
 # Optional: documentation and deploy helpers (not required for the running app).
 # Remove from Git index if already tracked: git rm -r --cached docs deploy && git rm --cached *.md 2>nul
 /docs/
-/deploy/
 /*.md 
 !README.md
 
